@@ -102,6 +102,7 @@ if (dragging)
 				global.trash_picked = trash_choice
 			}
 			// Remove the item that was sorted
+			audio_play_sound(Trash_Sound,2,false)
 			instance_destroy();
 		}
         else if (place_meeting(x, y, Obj_recycling_bin))
@@ -202,6 +203,7 @@ if (dragging)
 				global.trash_sorted += 1
 				global.trash_picked = trash_choice
 			}
+			audio_play_sound(Trash_Sound,2,false)
 			instance_destroy();
 		}
 		else if (place_meeting(x, y, Obj_compost_bin))
@@ -246,6 +248,7 @@ if (dragging)
                 }
 		
 			}
+			audio_play_sound(Trash_Sound,2,false)
 			instance_destroy();
 			// Spawn a new random trash item if the monster is alive
 			if (!global.game_won and room == Fight_3)
