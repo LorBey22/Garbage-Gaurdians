@@ -3,7 +3,7 @@ draw_self();
 
 
 // Check whether the mouse is hovering over this item
-if (position_meeting(mouse_x, mouse_y, id))
+if (position_meeting(mouse_x, mouse_y, id) and !global.explantion_up)
 {
     var item_name = "Trash";
 

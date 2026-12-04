@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.36666667,
+  "duration":0.13333334,
   "exportDir":"",
   "name":"Button_Click",
   "parent":{

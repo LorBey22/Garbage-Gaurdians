@@ -2,8 +2,11 @@ if (dragging)
 {
     if (mouse_check_button(mb_left))
     {
-        x = mouse_x + offset_x;
+		if (!global.explantion_up)
+        {
+		x = mouse_x + offset_x;
         y = mouse_y + offset_y;
+		}
     }
     else
     {

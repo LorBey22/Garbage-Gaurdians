@@ -12,8 +12,8 @@ if (global.show_tutorial and global.trash_sorted == 0 and room == Fight_1)
 	draw_set_font(Font1)
 
     draw_text(x+200, y+50, @"DRAG ME TO THE TRASH
-	TO DEFEAT THE
-	TRASH MONSTER!");
+TO DEFEAT THE
+TRASH MONSTER!");
 
     draw_set_color(c_white);
 	
@@ -36,7 +36,7 @@ if (global.show_tutorial and global.trash_sorted == 1 and room == Fight_1 and !g
 }
 
 // Check whether the mouse is hovering over this item
-if (position_meeting(mouse_x, mouse_y, id))
+if (position_meeting(mouse_x, mouse_y, id) and !global.explantion_up)
 {
     var item_name = "Trash";
 
@@ -65,7 +65,7 @@ if (position_meeting(mouse_x, mouse_y, id))
     draw_set_valign(fa_middle);
 
     // Draw the item's name above it
-    draw_text(x, y - 20, item_name);
+    draw_text(x+20, y - 20, item_name);
 
     // Reset drawing alignment
     draw_set_halign(fa_left);

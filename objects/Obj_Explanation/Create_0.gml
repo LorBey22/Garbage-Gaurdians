@@ -1,3 +1,5 @@
+global.explantion_up = true
+
 
 if global.trash_picked == Obj_candy_wrapper
 {
